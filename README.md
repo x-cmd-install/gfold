@@ -23,6 +23,16 @@ Total: **2,599** lines of code across **32** files in the top 5 languages.
 | JavaScript | 14 | 0 | 0 | 1 |
 | Markdown | 0 | 740 | 437 | 13 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/29 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/nickgerace/gfold>
@@ -47,12 +57,12 @@ Total: **2,599** lines of code across **32** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-10 | 0 | 1 | 1 | 0 | 0 | 1 |
-| 90d | 2026-09-10 | 1 | 8 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-12 | 1 | 8 | 1 | 0 | 0 | 13 |
-| 360d | 2025-12-14 | 3 | 9 | 1 | 0 | 0 | 26 |
-| last720d | 2024-12-19 | 9 | 25 | 1 | 3 | 0 | 72 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-11 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 90d | 2026-09-11 | 1 | 8 | 1 | 0 | 0 | 10 |
+| last180d | 2026-06-13 | 1 | 8 | 1 | 0 | 0 | 13 |
+| 360d | 2025-12-15 | 3 | 9 | 1 | 0 | 0 | 26 |
+| last720d | 2024-12-20 | 9 | 25 | 1 | 3 | 0 | 72 |
 
 ## Release assets
 
@@ -76,4 +86,4 @@ Install metadata for gfold lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:57:35Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:32:44Z._

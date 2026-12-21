@@ -1,7 +1,7 @@
-- repo: nix_stable_24_05
+- repo: nix_stable_25_11
   srcname: gfold
   visiblename: gfold
-  version: 4.4.1
+  version: 2025.9.0
   origversion: null
   status: outdated
   summary: CLI tool to help keep track of your Git repositories, written in Rust
@@ -126,6 +126,17 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: gfold
+  visiblename: gfold
+  version: 2025.4.0
+  origversion: null
+  status: outdated
+  summary: CLI tool to help keep track of your Git repositories, written in Rust
+  maintainers:
+    - sigmanificient@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_25
   subrepo: community
   srcname: gfold
@@ -200,7 +211,7 @@
   binname: gfold
   visiblename: devel/gfold
   version: 4.0.0
-  origversion: 4.0.0_40
+  origversion: 4.0.0_41
   status: outdated
   summary: CLI tool to help keep track of your Git repositories
   maintainers:
@@ -268,32 +279,21 @@
   summary: A CLI tool to help keep track of Git repositories
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_05
+  srcname: gfold
+  visiblename: gfold
+  version: 4.4.1
+  origversion: null
+  status: outdated
+  summary: CLI tool to help keep track of your Git repositories, written in Rust
+  maintainers:
+    - sigmanificient@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_24_11
   srcname: gfold
   visiblename: gfold
   version: 4.5.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to help keep track of your Git repositories, written in Rust
-  maintainers:
-    - sigmanificient@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: gfold
-  visiblename: gfold
-  version: 2025.4.0
-  origversion: null
-  status: outdated
-  summary: CLI tool to help keep track of your Git repositories, written in Rust
-  maintainers:
-    - sigmanificient@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: gfold
-  visiblename: gfold
-  version: 2025.9.0
   origversion: null
   status: outdated
   summary: CLI tool to help keep track of your Git repositories, written in Rust

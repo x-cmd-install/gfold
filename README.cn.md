@@ -14,14 +14,14 @@ x install gfold
 
 ## 代码洞察
 
-合计: **2,599** 行代码（覆盖前 5 种语言、共 **32** 个文件）。
+合计: **2,616** 行代码（覆盖前 5 种语言、共 **32** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 2,517 | 48 | 317 | 14 |
-| Toml | 68 | 0 | 8 | 4 |
-| JavaScript | 14 | 0 | 0 | 1 |
-| Markdown | 0 | 740 | 437 | 13 |
+| Rust | 2,523 | 46 | 322 | 14 |
+| Toml | 67 | 0 | 8 | 4 |
+| JavaScript | 26 | 0 | 0 | 1 |
+| Markdown | 0 | 815 | 462 | 13 |
 
 ## OpenSSF Scorecard 评分
 
@@ -41,41 +41,41 @@ x install gfold
 
 ## 发布
 
-- **最新版本**: `2026.9.0` (2026-09-11)
-- **最近提交**: 2026-10-30
+- **最新版本**: `2026.12.1` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 405 · **Fork**: 24 · **开放 issue**: 123 · **贡献者**: 10
+- **Star**: 406 · **Fork**: 25 · **开放 issue**: 123 · **贡献者**: 13
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 179 · **开放 PR**: 2 · **已关闭 issue**: 116 · **开放 issue**: 7 · **提交数**: 360
+- **发布数**: 42 · **已合并 PR**: 181 · **开放 PR**: 1 · **已关闭 issue**: 116 · **开放 issue**: 7 · **提交数**: 373
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last180d | 2026-07-02 | 1 | 8 | 2 | 0 | 0 | 13 |
-| 360d | 2026-01-03 | 2 | 8 | 2 | 0 | 0 | 22 |
-| last720d | 2025-01-08 | 9 | 24 | 2 | 3 | 0 | 71 |
+| 30d | 2026-11-30 | 2 | 2 | 0 | 0 | 0 | 13 |
+| last60d | 2026-10-31 | 2 | 2 | 1 | 0 | 0 | 13 |
+| 90d | 2026-10-01 | 2 | 3 | 1 | 0 | 0 | 14 |
+| last180d | 2026-07-03 | 3 | 10 | 1 | 0 | 0 | 26 |
+| 360d | 2026-01-04 | 4 | 10 | 1 | 0 | 0 | 35 |
+| last720d | 2025-01-09 | 11 | 26 | 1 | 1 | 0 | 84 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gfold-darwin-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-darwin-aarch64) | 1.7 MiB | `native/darwin/arm64` |
-| [gfold-darwin-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-darwin-x86-64) | 1.8 MiB | `native/darwin/x64` |
-| [gfold-linux-gnu-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-linux-gnu-aarch64) | 1.9 MiB | `native/linux/arm64/glibc` |
-| [gfold-linux-gnu-powerpc64le](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-linux-gnu-powerpc64le) | 2.4 MiB | `other` |
-| [gfold-linux-gnu-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-linux-gnu-x86-64) | 2.1 MiB | `other` |
-| [gfold-linux-musl-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-linux-musl-aarch64) | 2.0 MiB | `native/linux/arm64/musl` |
-| [gfold-linux-musl-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-linux-musl-x86-64) | 2.2 MiB | `other` |
-| [gfold-windows-x86-64.exe](https://github.com/nickgerace/gfold/releases/download/2026.9.0/gfold-windows-x86-64.exe) | 2.2 MiB | `native/win/x64` |
+| [gfold-darwin-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-darwin-aarch64) | 1.8 MiB | `native/darwin/arm64` |
+| [gfold-darwin-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-darwin-x86-64) | 1.9 MiB | `native/darwin/x64` |
+| [gfold-linux-gnu-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-aarch64) | 2.0 MiB | `native/linux/arm64/glibc` |
+| [gfold-linux-gnu-powerpc64le](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-powerpc64le) | 2.5 MiB | `other` |
+| [gfold-linux-gnu-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-x86-64) | 2.2 MiB | `other` |
+| [gfold-linux-musl-aarch64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-musl-aarch64) | 2.1 MiB | `native/linux/arm64/musl` |
+| [gfold-linux-musl-x86-64](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-musl-x86-64) | 2.3 MiB | `other` |
+| [gfold-windows-x86-64.exe](https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-windows-x86-64.exe) | 2.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ gfold 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:57:25Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:39:55Z._

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1851872,
       "digest": "sha256:84492734171f0d39f396efbdfa2d0b57181f5e0f7aabaf66d4afe2096f616922",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-29T19:03:26Z",
       "updated_at": "2026-12-29T19:03:27Z",
       "browser_download_url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-darwin-aarch64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2079952,
       "digest": "sha256:63b1ff853324ad3935d4cb95dcce5e370c46abd04052cf85bb8ccc8a59099199",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-29T19:03:04Z",
       "updated_at": "2026-12-29T19:03:07Z",
       "browser_download_url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-aarch64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2641032,
       "digest": "sha256:4e7d107ebcc63db225619a97056ae62c1d1e5de6eca9f42941dbccac6f34724a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-29T19:03:59Z",
       "updated_at": "2026-12-29T19:04:02Z",
       "browser_download_url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-powerpc64le"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2340336,
       "digest": "sha256:a2d6ff013c3e2754cd2cc870059dff95ff490890cc157aeafca512700e40dd84",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-29T19:03:53Z",
       "updated_at": "2026-12-29T19:03:53Z",
       "browser_download_url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-linux-gnu-x86-64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2113536,
       "digest": "sha256:b6529e127c170481f05744a875cbd240f9e95ea25a8061eb87b0373fea25a6d8",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-29T19:04:26Z",
       "updated_at": "2026-12-29T19:04:26Z",
       "browser_download_url": "https://github.com/nickgerace/gfold/releases/download/2026.12.1/gfold-windows-x86-64.exe"
